@@ -1,0 +1,8 @@
+# Compiled Java class files
+*.class
+
+# VS Code settings folder
+.vscode/
+
+# Build folders
+bin/
